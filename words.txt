@@ -28,7 +28,6 @@ bolla	100001
 sámner	100001
 keém ót	100001
 keémfot	100001
-Kéemfot	100000
 ór	1944
 ar	1809
 ót	1771
@@ -39,7 +38,6 @@ or	1221
 uggwá	1159
 mazé	1047
 beggín	1031
-gláss	1003
 poigambor	1003
 sábon	1003
 bakcú	1002
@@ -243,6 +241,7 @@ añárar	107
 hoóde	106
 rakó	106
 óla	105
+cámel	104
 hoiyé	104
 fura	104
 zagat	104
@@ -299,7 +298,6 @@ dil	81
 fotti	81
 goríbou	81
 niyom	80
-cámel	80
 híbaye	80
 maazur	80
 hoiyó	79
@@ -350,7 +348,6 @@ dilé	69
 hókumot	68
 saá	68
 mac	68
-ciz	67
 kaanun	67
 Fottidin	67
 fottí	67
@@ -630,6 +627,7 @@ indhilla	35
 thep	35
 gan	35
 WFP	35
+siím	35
 zailé	35
 híbayé	35
 beçi	34
@@ -817,7 +815,6 @@ sázar	25
 loí	25
 Kriccen	24
 elóm	24
-cámil	24
 mutabek	24
 duniyair	24
 gaa	24
@@ -979,7 +976,6 @@ beéckom	20
 beraitó	20
 zanér	20
 raacén	20
-siím	20
 maiyafuaindé	20
 míthing	20
 fúinnode	20
@@ -1299,7 +1295,6 @@ mohómari	15
 thika	15
 forédde	15
 fár	15
-SIM	15
 sinér	15
 óibo	15
 órsáñte	15
@@ -2704,7 +2699,7 @@ gorídiya	5
 ótnofar	5
 pretís	5
 moóusom	5
-people	5
+pípol	5
 zano	5
 barbar	5
 rejisthar	5
@@ -2714,7 +2709,7 @@ hóro	5
 deikké	5
 gíri	5
 síil	5
-sure	5
+ciúr	5
 án	5
 uún	5
 uitará	5
@@ -3181,7 +3176,6 @@ praibéith	5
 morotfuain	5
 ówat	5
 onñore	5
-oiyó	5
 banaibóllla	5
 dormiyan	5
 tulonat	5
@@ -5409,7 +5403,7 @@ nohoói	2
 Irak	2
 bekaida	2
 kiár	2
-problem	2
+problém	2
 baáirgoijjé	2
 teknoloji	2
 Jafan	2
@@ -5772,7 +5766,6 @@ hoñcoçifélo	2
 tók	2
 moór	2
 tara	2
-aijó	2
 maal	2
 gudam	2
 ajnobi	2
@@ -6072,7 +6065,6 @@ fíro	2
 muu	2
 fárakot	2
 Íballá	2
-Oiza	2
 óizagói	2
 zanóya	2
 defélaiyi	2
@@ -6296,7 +6288,6 @@ ekkubare	1
 taasufi	1
 galagali	1
 oinnai	1
-oinniyai	1
 galide	1
 botzubani	1
 razió	1
@@ -7864,7 +7855,6 @@ fúañna	1
 duáinna	1
 cóki	1
 áñcorsó	1
-oiye	1
 harone	1
 wajálla	1
 bútah	1
@@ -8671,7 +8661,6 @@ boroizzot	1
 ehéteramgor	1
 ekeram	1
 ónar	1
-oiggosára	1
 zitu	1
 dhamíc	1
 gorídde	1
@@ -11970,7 +11959,7 @@ Yunus	1
 hamai	1
 elómdar	1
 Yusúf	1
-Young	1
+Yoóng	1
 Women	1
 Association	1
 Zafór	1
