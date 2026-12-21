@@ -2,7 +2,7 @@ aanrar	añárar
 aanrár	añárar
 aarar	añárar
 aañrar	añárar
-achieve	Ecíf
+achieve	ecíf
 adde	edde
 ahon	ehón
 ahón	ehón
@@ -47,7 +47,7 @@ card	kaádh
 carefully	keyárfuli
 case	keis
 challenge	celénj
-change	Ceéñij
+change	ceéñij
 choice	cuwáis
 cicr	CIC'r
 civil	sivíl
@@ -86,7 +86,7 @@ doilla	dhoilla
 download	dhawúnludh
 drain	dhrein
 drawing	Dhróing
-dress	Dhrés
+dress	dhrés
 duty	dhiyúthi
 dé	zardé
 díto	ditou
@@ -307,7 +307,7 @@ tomtom	Thom Thom
 toura	Tourat
 transfer	thransfár
 translate	thransléith
-translator	Transléithar
+translator	transléithar
 treatment	thríthmen
 trust	thrásth
 tuan	tuán
