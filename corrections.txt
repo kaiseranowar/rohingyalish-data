@@ -6,6 +6,9 @@ achieve	ecíf
 adde	edde
 ahon	ehón
 ahón	ehón
+aijó	aijjóu
+aito	aitóu
+aitó	aitóu
 ajja	Aijja
 anarar	añárar
 anare	añáre
@@ -51,6 +54,7 @@ change	ceéñij
 choice	cuwáis
 cicr	CIC'r
 civil	sivíl
+ciz	cis
 communication	komiunikécen
 community	komíunithi
 complain	compléin
@@ -122,6 +126,7 @@ fuwa	fua
 fuwain	fuain
 game	Geím
 genetically	jenéthikeli
+gláss	gelás
 goittó	goittóu
 good	gúdh
 gore	goré
@@ -236,8 +241,14 @@ notice	nuthís
 noóibo	no óibou
 noóile	no óile
 ogguwá	uggwá
+oile	óile
+oinniyai	onniyai
+oiye	óiye
+oiyó	óiyo
+oiza	óiza
 ok	óuk
 old	oúldh
+oniyai	onniyai
 online	onláin
 onor	oñnor
 operation	Operecén
@@ -343,6 +354,7 @@ yunísiar	UNHCR
 yággwa	yóggwa
 yággware	yóggware
 zainto	zaintou
+zaito	zaitou
 zeen	zeén
 zeetté	zeéñtte
 zetté	zeéñtte

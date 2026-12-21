@@ -105,6 +105,7 @@ soó	279
 yó	277
 ye	276
 ói	275
+cis	269
 yían	268
 faní	268
 do	266
@@ -137,7 +138,6 @@ tuáñr	212
 saádde	212
 maincóttu	207
 goróya	204
-cis	202
 de	201
 zaga	198
 nizor	194
@@ -148,7 +148,7 @@ hon	190
 hóraf	186
 keén	185
 NGO	185
-óiye	181
+óiye	182
 diya	181
 hoó	180
 lager	180
@@ -461,6 +461,7 @@ nitti	49
 cek	49
 añdá	49
 cánti	49
+zaitou	49
 tói	49
 zorurot	49
 rakí	49
@@ -687,7 +688,6 @@ reputh	30
 zanibólla	30
 farér	30
 haindá	30
-zaito	30
 tuáñrálla	30
 gair	29
 elan	29
@@ -1019,7 +1019,6 @@ goijjí	19
 matát	19
 áte	19
 inkar	19
-zaitou	19
 háibar	19
 hóran	19
 cíka	19
@@ -1557,6 +1556,7 @@ honnán	11
 Yaqub	11
 mozar	11
 báfani	11
+óiyo	11
 zané	11
 goróor	11
 biakkín	11
@@ -2508,7 +2508,6 @@ aiccíla	6
 añáráttu	6
 sóida	6
 féille	6
-óiyo	6
 loiyó	6
 zalem	6
 hórab	6
@@ -2576,6 +2575,7 @@ ekkisím	5
 enam	5
 hótornak	5
 haim	5
+óiza	5
 hórat	5
 keñil	5
 tole	5
@@ -3284,7 +3284,7 @@ buzóor	5
 sílif	5
 tuáñara	5
 faníttu	5
-aitó	5
+aitóu	5
 etún	5
 táaito	5
 háñsat	5
@@ -4191,7 +4191,6 @@ gáñça	3
 morkoz	3
 dhula	3
 dóradóri	3
-óiza	3
 bálluk	3
 darí	3
 mairfith	3
@@ -5225,6 +5224,7 @@ istri	2
 uñthni	2
 bahór	2
 milon	2
+gelás	2
 fáil	2
 kompyutar	2
 gojjé	2
@@ -5766,6 +5766,7 @@ hoñcoçifélo	2
 tók	2
 moór	2
 tara	2
+aijjóu	2
 maal	2
 gudam	2
 ajnobi	2
@@ -6288,6 +6289,7 @@ ekkubare	1
 taasufi	1
 galagali	1
 oinnai	1
+onniyai	1
 galide	1
 botzubani	1
 razió	1

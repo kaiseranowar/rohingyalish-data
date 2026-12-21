@@ -196,6 +196,7 @@ dhoóñr	gorí	21
 baár	or	21
 hoicca	fua	21
 ar	hítarare	21
+cis	gún	21
 híin	óttu	21
 faro	fán	21
 or	baabute	21
@@ -249,7 +250,6 @@ héndhilla	uggwá	18
 mili	yoré	18
 ar	oñne	18
 goríbolla	kucíc	18
-cis	gún	18
 kucíc	goró	18
 fare	ar	18
 fúañti	mili	18
@@ -572,6 +572,7 @@ bon	gorí	12
 ki	ham	12
 ot	zai	12
 keéngorí	gorí	12
+hánar	cis	12
 uggwá	tuán	12
 bollok	ot	12
 mubáil	ór	12
@@ -980,7 +981,7 @@ mone	hoilé	9
 yáto	thep	9
 maincóttu	gór	9
 ót	uggwá	9
-zaito	no	9
+zaitou	no	9
 háiddo	dede	9
 dóro	tuñí	9
 maincólla	ki	9
@@ -1050,7 +1051,6 @@ rasta	gáñth	9
 jam	ói	9
 hoódde	hítarar	9
 fuaindóre	ki	9
-hánar	cis	9
 keéngorí	hól	9
 foillé	keéngorí	9
 ngo	modot	9
@@ -1109,6 +1109,7 @@ ain	kaanun	8
 kíal	goijjé	8
 bicí	zoruri	8
 dui	háftat	8
+hárr	cis	8
 fura	gor	8
 zahér	goijjé	8
 bicí	duré	8
@@ -1120,6 +1121,7 @@ hók	ókkol	8
 súal	juab	8
 dhor	lagoon	8
 gorí	nofaréde	8
+cis	or	8
 zuban	ottú	8
 maar	bóin	8
 dhákortu	egana	8
@@ -2628,6 +2630,7 @@ ejazot	do	5
 di	yóre	5
 beggún	fúañti	5
 aróu	bála	5
+or	cis	5
 oinno	honó	5
 oinno	zehonó	5
 hóraf	gorí	5
@@ -2694,6 +2697,7 @@ córik	óiye	5
 córik	óon	5
 guzori	giyóide	5
 leth	holom	5
+goréde	cis	5
 bicí	manúic	5
 keis	goijjé	5
 asór	goré	5
@@ -2963,6 +2967,7 @@ agafisá	ekdhoilla	4
 biasana	gor	4
 mocuwara	gorá	4
 or	fethi	4
+aséde	cis	4
 théka	loiye	4
 modot	goróon	4
 kontróul	gor	4
@@ -3353,6 +3358,7 @@ tortib	de	4
 hora	gorí	4
 dúwede	jiníc	4
 manúic	áñçade	4
+dedé	cis	4
 gana	goóuya	4
 cuppe	cuppe	4
 siyon	rasta	4
@@ -3435,6 +3441,7 @@ torfóttu	hotá	4
 hotá	hoité	4
 dola	óibou	4
 óile	yó	4
+óiyo	ar	4
 or	bútottu	4
 gun	dahái	4
 óre	sóiyi	4
@@ -3456,6 +3463,7 @@ zagói	foribóu	4
 fáisela	gorí	4
 óigiyói	ar	4
 aái	baade	4
+cis	loi	4
 ókkol	ar	4
 no	saá	4
 uggwá	ye	4
@@ -3518,6 +3526,7 @@ hañsé	hañsé	3
 cúndor	or	3
 mora	ré	3
 duk	di	3
+cis	óre	3
 do	not	3
 uore	hókum	3
 eraiya	kela	3
@@ -4142,7 +4151,6 @@ gorí	dahó	3
 ekkán	fothúr	3
 fothúr	dhákottu	3
 dhákottu	fotti	3
-cis	or	3
 or	dam	3
 dam	gín	3
 gín	lekí	3
@@ -4201,7 +4209,6 @@ híyan	hoó	3
 hoó	bazu	3
 ot	hítara	3
 nitti	estemal	3
-goréde	cis	3
 neki	fúroin	3
 fúroin	fusóni	3
 fusóni	yáto	3
@@ -7390,6 +7397,7 @@ thaim	nelai	3
 nelai	yoré	3
 yoré	eçé	3
 eçé	córik	3
+córik	óiyo	3
 maincór	súal	3
 súal	mutabek	3
 mutabek	korunabáires	3
@@ -8527,8 +8535,8 @@ thep	dekóor	3
 zodi	thep	3
 thep	ibáttu	3
 ibáttu	faní	3
-faní	aitó	3
-aitó	etún	3
+faní	aitóu	3
+aitóu	etún	3
 etún	ót	3
 ót	eçé	3
 eçé	ki	3
@@ -9205,7 +9213,7 @@ cekpuáin	yían	3
 ót	tíya	3
 tíya	gérai	3
 gérai	félaiye	3
-félaiye	zaito	3
+félaiye	zaitou	3
 no	dér	3
 dér	hétun	3
 zodi	math	3
@@ -9958,7 +9966,7 @@ forér	kintu	3
 kintu	cek	3
 cek	puain	3
 puain	óttu	3
-óttu	zaito	3
+óttu	zaitou	3
 no	der	3
 híbaye	ar	3
 bái	zai	3
@@ -10802,8 +10810,8 @@ hoói	oñnottú	3
 oñnottú	fusár	3
 fusár	goríle	3
 goríle	oñne	3
-hoçé	zaito	3
-zaito	dahaí	3
+hoçé	zaitou	3
+zaitou	dahaí	3
 dahaí	diba	3
 ttu	míthing	3
 míthing	yáto	3
@@ -11044,6 +11052,7 @@ héndhilla	ki	3
 ziín	eçé	3
 eçé	keém	3
 no	mile	3
+hom	cis	3
 loi	yáre	3
 yáre	gura	3
 fuaindólla	ki	3
@@ -11138,8 +11147,8 @@ uore	ki	3
 ki	gas	3
 gas	lagai	3
 lagai	faribóu	3
-maincé	zaito	3
-zaito	saádde	3
+maincé	zaitou	3
+zaitou	saádde	3
 saádde	hítaro	3
 muúntu	hudún	3
 hudún	totorharir	3
@@ -11351,7 +11360,7 @@ birbijja	ói	3
 giyói	tóile	3
 keéngorí	eckul	3
 ot	héto	3
-héto	zaito	3
+héto	zaitou	3
 fuattú	fonnán	3
 fonnán	mon	3
 mon	lage	3
@@ -11603,8 +11612,8 @@ gór	solaití	3
 mockil	ói	3
 ói	zargói	3
 fuaindóttu	ecklut	3
-ecklut	zaito	3
-zaito	kúci	3
+ecklut	zaitou	3
+zaitou	kúci	3
 fán	eckul	3
 ot	ki	3
 ókkol	tákóonsa	3
@@ -12072,6 +12081,7 @@ golot	bebáar	2
 beinsáfi	goré	2
 bekaanuni	goré	2
 oinnai	goré	2
+onniyai	goré	2
 botsólluk	goré	2
 hóraf	zuban	2
 zuban	sola	2
@@ -12355,6 +12365,7 @@ lagaya	ókkol	2
 añtir	matá	2
 baára	añti	2
 sép	gula	2
+estemal	cis	2
 dorhás	tulá	2
 torika	estemal	2
 estemal	ot	2
@@ -12628,6 +12639,7 @@ haçi	gól	2
 ceththá	zaáñs	2
 fuain	noóde	2
 noóde	beçi	2
+cúrur	cis	2
 asási	hísafe	2
 dúoni	gaála	2
 baskét	boól	2
@@ -13467,6 +13479,7 @@ ahéri	matát	2
 hosúrir	laayek	2
 sáñzar	laayek	2
 manúic	yá	2
+yá	cis	2
 óre	fuñzoon	2
 solasol	or	2
 meçi	bútor	2
@@ -13498,6 +13511,7 @@ moncá	aséde	2
 zaittou	saáde	2
 bijilir	kaáron	2
 ethaim	ot	2
+cikaibóude	cis	2
 fonnár	forugram	2
 añçú	behañgorí	2
 behañgorí	izzot	2
@@ -13991,6 +14005,7 @@ cóndo	aséde	2
 cóndo	óla	2
 cók	ola	2
 cók	aséde	2
+thaim	óiye	2
 ólla	bóuli	2
 thaim	aiccé	2
 dui	nombóri	2
@@ -14012,6 +14027,7 @@ bicí	loredé	2
 lorasora	goréde	2
 lorasora	gorí	2
 taakot	gorí	2
+fúçede	cis	2
 fottí	ekzon	2
 fottí	thaim	2
 fottí	ekmotta	2
@@ -14059,6 +14075,9 @@ elektrík	wala	2
 kaáren	óla	2
 bijili	ola	2
 elektruník	zoriya	2
+asási	cis	2
+buniyadi	cis	2
+asól	cis	2
 neelai	diya	2
 bat	diyagiyé	2
 mootobor	manúic	2
@@ -14164,6 +14183,7 @@ nam	ola	2
 hókdar	óla	2
 adikari	hók	2
 alok	aséde	2
+daházarde	cis	2
 wojud	aséde	2
 aséde	ziníc	2
 gorí	liís	2
@@ -14210,6 +14230,7 @@ kaayem	gorér	2
 buniyat	dháler	2
 kaayem	goróon	2
 kaayem	gorá	2
+kaayemi	cis	2
 kiyaz	gor	2
 hísaf	gor	2
 kiyaz	goijjé	2
@@ -14407,6 +14428,7 @@ idd	milon	2
 gaa	gorom	2
 gorom	óiye	2
 zor	uiththé	2
+gelás	ór	2
 ór	tar	2
 kéti	zaga	2
 bil	zaga	2
@@ -14432,6 +14454,7 @@ laás	ottu	2
 thiañfoisá	loi	2
 maali	modot	2
 thiñyar	modot	2
+tuaifaiyedé	cis	2
 norom	sórom	2
 ebbre	siyon	2
 ebbre	coñço	2
@@ -14610,6 +14633,8 @@ uore	za	2
 uormikká	za	2
 sóol	darí	2
 sóoilla	darí	2
+fuñzibár	cis	2
+fuñzagoréde	cis	2
 goólf	kéla	2
 bála	amól	2
 rada	háñc	2
@@ -14716,6 +14741,7 @@ cíba	bañc	2
 galor	doró	2
 doró	sal	2
 hoc	faní	2
+doró	cis	2
 duk	goréde	2
 mehénnot	goréde	2
 nuksan	goijjé	2
@@ -16138,6 +16164,7 @@ agor	hotá	2
 furana	hotá	2
 italir	kókswé	2
 italir	nodhél	2
+baiththa	cis	2
 añçúr	maala	2
 bafor	bóin	2
 jeçí	báiyor	2
@@ -16536,6 +16563,7 @@ cúndor	goríder	2
 toiyar	goríder	2
 tong	nozor	2
 tong	héyal	2
+hánafinar	cis	2
 cúru	goróon	2
 guccá	dahóon	2
 guccá	tulíde	2
@@ -17040,6 +17068,7 @@ satan	grudhú	2
 thaiyon	báza	2
 moris	báza	2
 hóro	gañçá	2
+gañçá	cis	2
 kirmair	lorá	2
 bóri	er	2
 bóriera	giyé	2
@@ -18038,9 +18067,11 @@ bicí	niso	2
 kúb	bicí	2
 zali	buth	2
 uore	solede	2
+solede	cis	2
 fatila	góra	2
 góra	dhoilla	2
 dhoilla	rakóni	2
+rakóni	cis	2
 louwór	rok	2
 booñl	hath	2
 hath	gonzi	2
@@ -18065,6 +18096,7 @@ bicí	bodoledé	2
 bicí	bodolifaredé	2
 zurgorí	mare	2
 abas	dhoóñr	2
+ooledé	cis	2
 dam	homar	2
 homar	habos	2
 nuksan	hámla	2
@@ -18116,6 +18148,9 @@ dorhar	óiye	2
 muútaj	gorér	2
 dorhar	gorér	2
 zorurot	asé	2
+luwár	cis	2
+rufar	cis	2
+cúnar	cis	2
 ekkena	gorom	2
 ekkákka	gorom	2
 húñciar	goijjé	2
@@ -19233,6 +19268,8 @@ fúna	re	1
 re	ar	1
 ré	loifélai	1
 loifélai	faittou	1
+allahr	cis	1
+cis	beggín	1
 uore	pawár	1
 hémota	wala	1
 óu	manúic	1
@@ -19604,10 +19641,11 @@ oré	manilor	1
 manilor	ar	1
 ót	foóila	1
 foóila	kafér	1
-óiyo	ar	1
 túra	kimot	1
 no	kinno	1
 gura	gura	1
+gura	cis	1
+cis	háñsil	1
 háñsil	goríbélla	1
 goríbélla	añár	1
 óre	besi	1
@@ -20375,6 +20413,7 @@ uggwá	tuáñrar	1
 tuáñra	nizortú	1
 nizortú	fosón	1
 fosón	nolagéde	1
+nolagéde	cis	1
 loi	aiyé	1
 tuáñra	tukabbori	1
 tukabbori	no	1
@@ -21254,6 +21293,8 @@ din	sóiyi	1
 sóiyi	uzu	1
 íba	mucérik	1
 baade	oinno	1
+oinno	cis	1
+cis	fuñzoya	1
 fuñzoya	ókkol	1
 bútottu	noó	1
 óu	musúlman	1
