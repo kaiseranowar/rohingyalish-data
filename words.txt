@@ -1,54 +1,12 @@
-bicí	100700
-hondhilla	100386
-mocuwara	100223
-uore	100217
-rasta	100207
-eckul	100166
-beggún	100158
-becí	100101
-eskul	100066
-Aijja	100064
-hóspithal	100056
-sábun	100052
-dubara	100046
-macthor	100018
-beizzoti	100010
-baccú	100009
-poikambor	100008
-céri	100006
-duara	100004
-cíçi	100004
-golóic	100002
-bormac	100002
-botmac	100002
-biadob	100002
-aibáccot	100001
-mocoora	100001
-bolla	100001
-sámner	100001
-keém ót	100001
-keémfot	100001
 ór	1944
 ar	1809
 ót	1771
 ki	1698
 gorí	1631
-ókkol	1476
+ókkol	1482
 or	1221
 uggwá	1159
 mazé	1047
-beggín	1031
-poigambor	1003
-sábon	1003
-bakcú	1002
-mackor	1002
-rassa	1002
-aibíccot	1001
-azia	1001
-hoñilla	1001
-beezziti	1001
-biaddop	1001
-bella	1001
 no	968
 Oñnor	931
 híyan	876
@@ -58,11 +16,12 @@ gór	780
 Tuñí	732
 yáto	727
 ot	724
+bicí	699
 keém	677
 oñne	676
 ekkán	649
 goró	647
-gorá	637
+gorá	642
 maincé	623
 loi	609
 modot	574
@@ -82,10 +41,11 @@ gor	440
 thaim	433
 híbare	420
 hítara	385
+hondhilla	385
 édde	380
 gom	372
 faribóu	366
-asé	344
+asé	354
 zoriya	343
 zodi	341
 né	340
@@ -98,6 +58,7 @@ fothú	302
 gún	296
 tará	295
 mockil	287
+kessú	285
 héfazot	285
 goijjó	285
 baabute	285
@@ -110,7 +71,6 @@ yían	268
 faní	268
 do	266
 fuaindóre	265
-kessú	260
 goríbolla	260
 hítarare	260
 hítarar	255
@@ -126,17 +86,20 @@ añára	227
 lói	225
 estemal	224
 baade	223
+mocuwara	222
 hána	221
 bútore	221
 fúañti	219
 foribóu	219
 tuáñra	217
+uore	216
 gorér	214
 zaintou	214
 biaram	213
 tuáñr	212
 saádde	212
 maincóttu	207
+rasta	206
 goróya	204
 de	201
 zaga	198
@@ -163,6 +126,7 @@ zai	167
 Oñnorár	166
 tarár	165
 hítarattu	165
+eckul	165
 Allah	164
 fusár	164
 faribá	163
@@ -172,6 +136,7 @@ Essátolla	160
 aróu	157
 tuáñrar	157
 maincóre	157
+beggún	156
 din	155
 héçe	155
 lage	154
@@ -251,6 +216,7 @@ mouka	102
 oinno	101
 becók	100
 fuaindóttu	100
+becí	100
 ooin	98
 ottú	98
 hosúri	98
@@ -300,9 +266,9 @@ goríbou	81
 niyom	80
 híbaye	80
 maazur	80
+gaat	79
 hoiyó	79
 zulúm	78
-gaat	78
 maabaf	78
 torika	77
 néki	77
@@ -364,6 +330,7 @@ thándha	65
 háalot	65
 asté	65
 gorom	65
+eskul	65
 ottót	65
 fuaindólla	65
 fúinno	65
@@ -374,6 +341,7 @@ tuáñre	64
 córik	63
 lamba	63
 añí	63
+Aijja	63
 hóbor	62
 koum	62
 hótora	62
@@ -382,13 +350,14 @@ lain	61
 za	61
 lak	61
 mui	61
+beeckom	61
 deká	61
 mani	60
 bosór	60
 gas	60
 Añár	60
 burá	60
-beeckom	60
+endhilla	60
 óibolla	60
 doóna	60
 zaibou	60
@@ -405,6 +374,7 @@ zará	58
 demak	57
 raká	56
 ttu	56
+óitou	56
 jiníc	55
 torfóttu	55
 aram	55
@@ -418,9 +388,11 @@ híkka	55
 héfazotilla	55
 Bormát	55
 hóbora	55
+hóspithal	55
 lo	54
 abbar	54
 hámica	54
+waapes	54
 fáisela	54
 seróf	54
 baró	54
@@ -440,16 +412,16 @@ zoma	51
 muúntu	51
 niác	51
 garí	51
+hosora	51
 fakka	51
 goríbar	51
 aái	51
-óitou	51
+sábun	51
 banai	50
 gaar	50
 añáre	50
 ollá	50
 tákile	50
-endhilla	50
 goróde	50
 bís	50
 ditou	50
@@ -485,7 +457,6 @@ ziyán	47
 monot	47
 tákede	46
 eçé	46
-hosora	46
 háli	46
 gúm	46
 kérmos	46
@@ -497,10 +468,10 @@ forede	46
 hontú	46
 maincólla	46
 hól	45
+dubara	45
 hoijja	45
 doon	45
 táka	45
-waapes	45
 féla	45
 baf	45
 wala	45
@@ -693,6 +664,7 @@ gair	29
 elan	29
 giye	29
 uldha	29
+beggín	29
 borat	29
 zehonó	29
 fanír	29
@@ -793,7 +765,6 @@ zone	25
 lowa	25
 neli	25
 foredde	25
-keccú	25
 nizámmari	25
 zonor	25
 héfazotir	25
@@ -1103,6 +1074,7 @@ bóri	17
 howá	17
 gólai	17
 doya	17
+macthor	17
 sab	17
 goríbélla	17
 ayat	17
@@ -1192,6 +1164,7 @@ gúra	15
 duniyai	15
 zoon	15
 góille	15
+zor	15
 azadi	15
 rukí	15
 góror	15
@@ -1331,7 +1304,6 @@ cók	14
 ótolla	14
 kaayem	14
 báiggo	14
-zor	14
 taré	14
 háñt	14
 gobá	14
@@ -1349,7 +1321,6 @@ frecan	13
 sép	13
 tulá	13
 kodor	13
-sámmor	13
 háiye	13
 hórafi	13
 uçí	13
@@ -1453,7 +1424,6 @@ uçá	12
 fóila	12
 tuo	12
 niyote	12
-sóon	12
 fojjonto	12
 estekbal	12
 óiyi	12
@@ -1559,13 +1529,6 @@ báfani	11
 óiyo	11
 zané	11
 goróor	11
-biakkín	11
-biakkúlun	11
-oore	11
-beezzeti	11
-hóccutal	11
-háccutal	11
-hácfotal	11
 tosdik	10
 waakí	10
 cúuida	10
@@ -1618,7 +1581,6 @@ oittosar	10
 sobór	10
 dua	10
 saáir	10
-endila	10
 óiyedé	10
 gwá	10
 ítara	10
@@ -1909,7 +1871,6 @@ loiyí	10
 górr	10
 Ismail	10
 hítarottú	10
-ase	10
 gorur	10
 keesú	10
 Hádiguna	10
@@ -1924,6 +1885,7 @@ farír	10
 táikkum	10
 homa	9
 káamel	9
+beizzoti	9
 manilo	9
 zimmadar	9
 hákiki	9
@@ -1946,6 +1908,7 @@ tua	9
 súurot	9
 for	9
 bekuf	9
+fána	9
 kuwot	9
 ruthi	9
 boól	9
@@ -2005,7 +1968,6 @@ zindegi	9
 thal	9
 mile	9
 forá	9
-wapes	9
 boddac	9
 báñge	9
 leikké	9
@@ -2060,6 +2022,7 @@ dak	8
 waazé	8
 bañdá	8
 kuththa	8
+baccú	8
 nosól	8
 zal	8
 burus	8
@@ -2157,7 +2120,6 @@ báfa	7
 nicána	7
 kiyas	7
 musáda	7
-faná	7
 yaa	7
 uçó	7
 ukil	7
@@ -2256,6 +2218,7 @@ félade	7
 rabeta	7
 doo	7
 mujilís	7
+poikambor	7
 torhari	7
 dón	7
 Óouri	7
@@ -2494,7 +2457,6 @@ gale	6
 mozulum	6
 baráiloir	6
 giyó	6
-okkol	6
 doijjé	6
 you	6
 fakkáde	6
@@ -2554,7 +2516,6 @@ zehoníkka	5
 bildhíng	5
 añtir	5
 tía	5
-gora	5
 loon	5
 ódodé	5
 thanathani	5
@@ -3016,7 +2977,6 @@ beizzottya	5
 nogorím	5
 Januwar	5
 niyolede	5
-hoñsora	5
 bisara	5
 goráttu	5
 saisoñijja	5
@@ -3288,6 +3248,7 @@ aitóu	5
 etún	5
 táaito	5
 háñsat	5
+céri	5
 aázá	5
 báañi	5
 bañdíbáccot	5
@@ -3594,7 +3555,6 @@ tuk	5
 biínna	5
 faníllá	5
 dahóna	5
-óito	5
 nodibólla	5
 háasgori	5
 borí	5
@@ -3619,7 +3579,7 @@ zaibolla	5
 táaibar	5
 thuúppes	5
 fáde	5
-Maiyafuaindottu	5
+Maiyafuaindóttu	5
 dhúkor	5
 faade	5
 Thaththittú	5
@@ -4195,6 +4155,7 @@ bálluk	3
 darí	3
 mairfith	3
 fiça	3
+duara	3
 bisána	3
 mag	3
 cúruwat	3
@@ -4503,6 +4464,7 @@ lodé	3
 wáasta	3
 boicóti	3
 háyat	3
+cíçi	3
 cúr	3
 haçe	3
 áñçade	3
@@ -4744,6 +4706,7 @@ dek	2
 muthamuthi	2
 korip	2
 Ipril	2
+sámmor	2
 noóibélla	2
 Arobi	2
 fáiselagor	2
@@ -5090,7 +5053,6 @@ hondila	2
 notákede	2
 laikká	2
 gáñthi	2
-fána	2
 tobágor	2
 neelaifél	2
 sófaiyi	2
@@ -5408,6 +5370,7 @@ baáirgoijjé	2
 teknoloji	2
 Jafan	2
 zok	2
+poigambor	2
 jéth	2
 duñr	2
 milo	2
@@ -5751,6 +5714,7 @@ fáçe	2
 fáçer	2
 sirer	2
 kúwa	2
+sábon	2
 dani	2
 sómaji	2
 frugram	2
@@ -6845,6 +6809,7 @@ hodú	1
 kinagiyé	1
 gírá	1
 bowl	1
+bakcú	1
 séle	1
 bini	1
 mogoz	1
@@ -8399,6 +8364,7 @@ sorá	1
 húchóbor	1
 húcir	1
 cúnarsóor	1
+golóic	1
 jugarafir	1
 hotornák	1
 udási	1
@@ -9088,7 +9054,6 @@ lesán	1
 kalaam	1
 lekáforar	1
 becábeci	1
-beecdhoóñr	1
 abasor	1
 tuñçala	1
 ahéribar	1
@@ -9262,7 +9227,6 @@ letharí	1
 laávgoróya	1
 laávar	1
 nisoilla	1
-beecniso	1
 bicíniso	1
 cóñçohát	1
 ebbreniso	1
@@ -10304,6 +10268,8 @@ huáic	1
 furagorá	1
 bolazura	1
 suda	1
+bormac	1
+botmac	1
 reith	1
 mul	1
 sóiyiman	1
@@ -10389,7 +10355,6 @@ holommar	1
 rejisthrecén	1
 dáiman	1
 mustakil	1
-beechom	1
 konthróulgor	1
 neelaido	1
 namonzur	1
@@ -10575,6 +10540,7 @@ Syndication	1
 refóth	1
 gandá	1
 bokuas	1
+biadob	1
 bodtomis	1
 hómota	1
 kaaidar	1
@@ -10868,6 +10834,7 @@ endilagorí	1
 leháza	1
 fólana	1
 cókgorá	1
+sóon	1
 ectemáyi	1
 rwabung	1
 maacéra	1
@@ -11210,6 +11177,7 @@ sáarfinic	1
 cíkah	1
 forái	1
 ustat	1
+mackor	1
 cíkardé	1
 cíkaar	1
 sugórfaní	1
@@ -11729,6 +11697,7 @@ tormus	1
 láing	1
 goir	1
 urer	1
+rassa	1
 ufai	1
 añárartu	1
 muhábbotgorí	1
@@ -12019,3 +11988,7 @@ háiwani	1
 abodola	1
 Afírikar	1
 é	1
+hoiyúm	1
+emarjénsi	1
+loiyum	1
+risíp	1

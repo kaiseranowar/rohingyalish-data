@@ -2,7 +2,9 @@ aanrar	añárar
 aanrár	añárar
 aarar	añárar
 aañrar	añárar
+ability	ebílithi
 achieve	ecíf
+achievement	ecífmen
 adde	edde
 ahon	ehón
 ahón	ehón
@@ -10,6 +12,7 @@ aijó	aijjóu
 aito	aitóu
 aitó	aitóu
 ajja	Aijja
+already	olrédhi
 anarar	añárar
 anare	añáre
 ani	añí
@@ -17,6 +20,7 @@ anrar	añárar
 answer	énsar
 arogguwá	ar
 aró	aróu
+ase	asé
 ask	ásk
 auto	othu
 aánrár	añárar
@@ -28,6 +32,9 @@ añi	añí
 añré	añáre
 añái	Añí
 bad	beédh
+bade	baade
+bandi	bañdí
+beechom	beeckom
 beggun	beggún
 beggúne	beggún
 behavior	bihéiviar
@@ -45,6 +52,8 @@ burmar	Bormár
 burmat	Bormát
 busy	bizí
 by	Bai
+bánde	bañdé
+bándi	bañdí
 bíci	bicí
 card	kaádh
 carefully	keyárfuli
@@ -68,14 +77,17 @@ course	kuús
 culture	kelcár
 cámil	cámel
 cémoth	cémith
+daból	dhaból
 dasé	dáse
 data	dhatha
+daásbin	dhasbín
 decision	dhisíjen
 deha	dahá
 dehá	dahá
 deka	deká
 delivery	dhelíbari
 desk	dheésk
+development	dhivelópmen
 dibo	dibou
 different	dhiférenth
 difficult	dhifíkalth
@@ -100,10 +112,13 @@ ede	eçé
 edit	edhíth
 education	edhukécen
 edé	eçé
+effort	efóth
 ekkada	ekkeda
 ekkan	ekkán
 electronic	elekthrónik
+emergency	emajénsi
 encourage	Inkaréj
+endila	endhilla
 enjoy	Injúai
 exactly	ekzékli
 experience	espérieñs
@@ -112,7 +127,9 @@ fail	fél
 failure	féiliar
 faito	faitou
 family	fémili
+faná	fána
 fañcót	fañccót
+fear	fíyar
 fekoóñrar	feth hoóñrar
 foittodin	fottidin
 foittódin	fottidin
@@ -129,12 +146,14 @@ genetically	jenéthikeli
 gláss	gelás
 goittó	goittóu
 good	gúdh
+gora	gorá
 gore	goré
 gori	gorí
 goribó	goríbou
 goríbo	goríbou
 gorífarer	gorí
 góre	goré
+hai	hái
 happiness	hépines
 health	héelth
 heette	heéñtte
@@ -147,6 +166,7 @@ heétté	heéñtte
 hibartu	híbattu
 history	hísthri
 hitalla	hítalla
+hodín	hodún
 hoibó	hoibóu
 hoitó	hoitóu
 hoiyimde	hoiyúmde
@@ -155,7 +175,7 @@ hoiyum	hoiyúm
 hoiyumde	hoiyúmde
 hoiyóum	hoiyúm
 honesty	onésthi
-hope	hóup
+hope	hoúp
 hosara	hosora
 hota	hotá
 house	haús
@@ -163,6 +183,8 @@ hoyimde	hoiyúmde
 hoíum	hoiyúm
 hoíumde	hoiyúmde
 hoíumdé	hoiyúmde
+hoñsora	hosora
+háibor	háibar
 háito	háitou
 héndila	héndhilla
 héndilla	héndhilla
@@ -180,8 +202,10 @@ hóngorer	hónggorér
 hóngoribo	hónggoríbou
 hóngoribou	hónggoríbou
 hóngoribóu	hónggoríbou
+imarjensi	emarjénsi
 important	impóthen
 improve	imprúf
+improvement	imprúfmen
 information	infomécen
 iron	aáiron
 iyan	yían
@@ -192,7 +216,9 @@ jaibollá	zaibollá
 jaiyum	zaiyum
 jibiril	Jibril
 journey	jaárni
+keccú	kessú
 keengori	keéngorí
+kesú	kessú
 keén gorí	keéngorí
 keéngori	keéngorí
 kindness	káinnes
@@ -212,6 +238,8 @@ love	laáf
 low	loú
 luwazar	luwa
 maiya fua	maiyafua
+maiyafuaindottu	maiyafuaindóttu
+maiyafuaindottun	maiyafuaindóttu
 management	menéjmen
 manuc	manúic
 manúc	manúic
@@ -220,6 +248,7 @@ meeting	míthing
 mehérbán	mehérban
 mix	miíx
 mobile	mubáil
+mocoora	mocuwara
 mocora	mocuwara
 mocuara	mocuwara
 molla	mollá
@@ -243,32 +272,41 @@ noóile	no óile
 ogguwá	uggwá
 oile	óile
 oinniyai	onniyai
+oito	óitou
+oitó	óitou
 oiye	óiye
 oiyó	óiyo
 oiza	óiza
 ok	óuk
+okkol	ókkol
 old	oúldh
 oniyai	onniyai
 online	onláin
 onor	oñnor
-operation	Operecén
+operation	operécen
 opportunity	opocúnithi
 past	paásth
 patience	pacéns
 patient	pecénth
+peace	Piís
 people	pípol
 possibility	posibílithi
 possible	pósibol
 poster	Pousthar
+present	presénth
 privacy	práivesi
 privately	praivéithli
 problem	problém
+progress	progrés
 proud	práudh
+purpose	parpás
 question	kwaccén
 racón	racén
+rakhón	rakóon
 rare	reyár
 read	rídh
 reason	rizén
+recíp	risíp
 relationship	relécencíp
 remember	rimémbar
 request	Rikués
@@ -316,12 +354,15 @@ time	thaim
 toin	thoin
 tomtom	Thom Thom
 toura	Tourat
+tradition	theredícen
 transfer	thransfár
 translate	thransléith
 translator	transléithar
 treatment	thríthmen
 trust	thrásth
+truth	thrút
 tuan	tuán
+tuni	Tuñí
 tuwán	tuán
 tuáñrár	tuáñrar
 tuñi	tuñí
@@ -337,16 +378,20 @@ upload	aplúdh
 use	yuús
 uthíub	Yuthíub
 want	wánth
+wapes	waapes
 water	wáthar
 weak	wiík
 whatsapp	Waásap
 wifi	waifái
+wolla	oulla
 work	woórk
 world	woóldh
 write	ráith
 yaan	yían
 yaggwa	yóggwa
 yan	yían
+yoogguwá	yóggwa
+yoogguwáttun	yóggwattu
 young	yoóng
 youtube	Yuthíub
 youtue	Yuthíub
@@ -370,7 +415,9 @@ zódi	zodi
 ékkán	ekkán
 ín	íin
 ófan	ó fan
+óhon	éhon
 óigiyoi	ói giyói
+óito	óitou
 óitokile	óitougilé
 óitou kíle	óitougilé
 ók	óuk

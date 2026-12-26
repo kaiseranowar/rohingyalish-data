@@ -2,6 +2,7 @@ keém	ór	100108
 thaim	ot	100098
 ókkol	óre	100079
 híyan	ót	100039
+gaat	zor	100004
 souk	ót	100003
 híyar	baade	100000
 gaat	ocúk	100000
@@ -36,8 +37,8 @@ gorí	faribóu	78
 yían	ót	75
 híin	óre	72
 maincé	zaintou	72
+gorá	giyé	70
 ór	bútore	70
-gorá	giyé	66
 óit	fare	66
 diya	giyé	65
 híin	ór	63
@@ -90,6 +91,7 @@ maincé	hoódde	36
 gura	fuain	35
 uggwá	yé	35
 allah	ye	35
+gorá	giye	34
 dhoilla	bodhoilla	34
 gorí	fare	34
 meérbani	gorí	34
@@ -110,7 +112,6 @@ or	maincé	33
 oñnor	deká	33
 deká	mozin	33
 saádde	keém	33
-gorá	giye	32
 sáf	gorí	31
 cis	bís	30
 fata	hoicca	30
@@ -213,6 +214,7 @@ kíyal	goijjó	21
 lagede	héndhilla	21
 gorí	hotá	21
 fare	fán	21
+kessú	ekkán	21
 taarif	goijjó	21
 híin	ót	21
 hítara	ki	21
@@ -517,7 +519,6 @@ diyo	ar	12
 bicí	ocánti	12
 yáto	gór	12
 oñnottú	kúci	12
-kessú	ekkán	12
 ólla	taarif	12
 dhakthor	hánat	12
 hon	zuban	12
@@ -764,6 +765,7 @@ ekkán	cis	9
 gom	lagede	9
 ór	ekkán	9
 liís	bano	9
+gom	kessú	9
 kessú	goró	9
 hoor	gún	9
 hítara	híyan	9
@@ -836,7 +838,6 @@ lói	honó	9
 híyan	buzái	9
 ekkán	zagat	9
 di	faribóu	9
-keccú	ekkán	9
 fore	híin	9
 estemal	goijjó	9
 gorí	táikko	9
@@ -903,6 +904,7 @@ asé	híin	9
 mockil	ór	9
 tonzím	ókkol	9
 mockil	ar	9
+hobór	ókkol	9
 báfo	ar	9
 lage	híin	9
 hoicca	fuain	9
@@ -1243,6 +1245,7 @@ bildhíng	ór	6
 añti	ókkol	6
 mokoror	goijjé	6
 bon	goijjé	6
+bon	gorá	6
 fúan	fúan	6
 hoijja	goróya	6
 doró	larái	6
@@ -1428,6 +1431,7 @@ gom	ki	6
 ki	goijjó	6
 ólla	nizoré	6
 nize	taarif	6
+gorí	kessú	6
 dil	ot	6
 tákit	fare	6
 édde	gura	6
@@ -1580,7 +1584,6 @@ bano	ar	6
 ar	cis	6
 yé	hoóde	6
 yáto	gom	6
-gom	kessú	6
 gom	lofzó	6
 estemal	goríba	6
 tuáñr	hoor	6
@@ -1625,6 +1628,7 @@ manúic	tuo	6
 fuaindé	añárare	6
 fool	banai	6
 ót	gom	6
+kessú	thaim	6
 fuattú	dhor	6
 dhor	lagit	6
 fare	yáto	6
@@ -2051,7 +2055,6 @@ aam	maincór	6
 baabute	hon	6
 hon	kisímma	6
 kisímma	hóbora	6
-hobór	ókkol	6
 faa	giyéde	6
 fa	fán	6
 híbar	biaram	6
@@ -2563,8 +2566,8 @@ hoódde	hítarottú	6
 hítarottú	bolé	6
 bolé	uggwá	6
 uggwá	goru	6
-goru	ase	6
-ase	goru	6
+goru	asé	6
+asé	goru	6
 goru	wá	6
 yé	bolé	6
 bolé	bicí	6
@@ -2869,7 +2872,6 @@ tortib	diyé	4
 tortib	diya	4
 gorí	er	4
 loiza	giyé	4
-bon	gorá	4
 tahákik	gor	4
 fusár	goijjé	4
 fusár	gorá	4
@@ -2880,7 +2882,7 @@ ekkaththá	gor	4
 zoma	gor	4
 antas	gor	4
 andaza	laga	4
-faná	tuoya	4
+fána	tuoya	4
 ehón	ót	4
 háli	asé	4
 dut	ór	4
@@ -2914,7 +2916,6 @@ tará	nizebaze	4
 hána	háde	4
 háde	zaga	4
 dóra	giyé	4
-gora	giyé	4
 besa	daháde	4
 daháde	hamrá	4
 kolób	arde	4
@@ -3092,7 +3093,6 @@ munaséf	hísafe	4
 bafor	bái	4
 bor	bái	4
 aái	giyói	4
-gaat	zor	4
 ahéri	gorá	4
 or	ouñl	4
 ouñl	or	4
@@ -3686,7 +3686,6 @@ kaayem	goró	3
 aijja	din	3
 ot	gom	3
 híballa	kúci	3
-gorí	kessú	3
 kessú	maincé	3
 maincé	fátiya	3
 fátiya	goré	3
@@ -4356,7 +4355,6 @@ gorí	táka	3
 táka	mockil	3
 oñnollá	fottidin	3
 fottidin	kessú	3
-kessú	thaim	3
 niyolo	boiyar	3
 boiyar	háibolla	3
 háibolla	yáto	3
@@ -5464,7 +5462,7 @@ yó	za	3
 oñnottú	búk	3
 búk	lagede	3
 lagede	híya	3
-híya	keccú	3
+híya	kessú	3
 ekkán	háibolla	3
 háibolla	kucíc	3
 fua	gom	3
@@ -5505,8 +5503,7 @@ hítarare	hoibáde	3
 hoibáde	oñnottú	3
 oñnottú	hítarar	3
 hítarar	fuáñti	3
-fuáñti	keccú	3
-keccú	thaim	3
+fuáñti	kessú	3
 thaim	haçaitóu	3
 haçaitóu	mone	3
 ki	kélaibou	3
@@ -6028,8 +6025,8 @@ miyáiya	tel	3
 tel	miyáiya	3
 miyáiya	maincóttu	3
 maincóttu	niyolede	3
-niyolede	hoñsora	3
-hoñsora	bisara	3
+niyolede	hosora	3
+hosora	bisara	3
 bisara	ar	3
 bicí	sábun	3
 sábun	ola	3
@@ -7657,8 +7654,7 @@ solilé	hítar	3
 hítar	taarif	3
 yé	yáto	3
 ye	gom	3
-gorí	keccú	3
-keccú	goríle	3
+kessú	goríle	3
 goríle	taarif	3
 no	daháitou	3
 daháitou	fare	3
@@ -7886,7 +7882,7 @@ cóith	gorá	3
 cúru	goréde	3
 híya	fosón	3
 yáto	kúcir	3
-kúcir	keccú	3
+kúcir	kessú	3
 ekkán	loi	3
 loi	díyan	3
 lari	félai	3
@@ -7947,7 +7943,6 @@ híyan	mutha	3
 mutha	muthi	3
 muthi	gorá	3
 diya	ói	3
-gom	keccú	3
 cómo	haça	3
 haça	gom	3
 gom	óiyede	3
@@ -10707,8 +10702,8 @@ hontú	loiba	3
 faní	sáf	3
 rakíbolla	yáto	3
 yáto	hosora	3
-hosora	óito	3
-óito	nodibólla	3
+hosora	óitou	3
+óitou	nodibólla	3
 nodibólla	tuáñra	3
 oñnorár	deká	3
 deká	mutabek	3
@@ -10840,7 +10835,7 @@ nóo	fáde	3
 fáde	óile	3
 ór	zuhar	3
 zuhar	keéngorí	3
-maiyafuaindottu	edde	3
+maiyafuaindóttu	edde	3
 edde	beçiyáindottu	3
 beçiyáindottu	gusól	3
 gusól	ór	3
@@ -11323,8 +11318,7 @@ buzíbolla	mockil	3
 óre	hól	3
 óile	keém	3
 maincé	hóbora	3
-hobór	okkol	3
-okkol	ekzone	3
+ókkol	ekzone	3
 keéngorí	foóñnsa	3
 baabute	dhoilla	3
 bodhoilla	urainna	3
@@ -12370,7 +12364,7 @@ dorhás	tulá	2
 torika	estemal	2
 estemal	ot	2
 ot	an	2
-tía	gora	2
+tía	gorá	2
 ot	rak	2
 tarík	luwa	2
 woktó	luwa	2
@@ -12884,7 +12878,7 @@ mouzúr	nam	2
 cokóli	leká	2
 kobza	gor	2
 kobaza	goijjé	2
-kobza	gora	2
+kobza	gorá	2
 garír	síth	2
 garír	cóurum	2
 garír	besa	2
@@ -13807,7 +13801,6 @@ dóri	rak	2
 zaitou	nodo	2
 neeiltou	nodo	2
 dóri	raikké	2
-bon	gora	2
 bongorí	rakágiyéde	2
 rakágiyéde	manúic	2
 tuai	lootfaa	2
@@ -14248,8 +14241,7 @@ asán	óttu	2
 óttu	mockil	2
 ot	zar	2
 hóraf	goijje	2
-hóraf	gora	2
-gora	giye	2
+hóraf	gorá	2
 guccá	tuillé	2
 saái	cekgoróon	2
 emtahán	louya	2
@@ -16724,7 +16716,7 @@ mekí	goijjá	2
 molai	goijjá	2
 hórafi	neelaiya	2
 sóiyi	bodoloon	2
-wapes	goróon	2
+waapes	goróon	2
 zobór	goróon	2
 bordac	goré	2
 nohói	táke	2
@@ -16758,7 +16750,7 @@ hámica	goréde	2
 mustakil	goijjé	2
 bakaida	raikké	2
 musolsól	gorí	2
-beechom	thíkgor	2
+beeckom	thíkgor	2
 dubara	thík	2
 thík	óon	2
 abbar	hól	2
@@ -17042,7 +17034,7 @@ zámila	óiye	2
 tobá	goré	2
 óitou	node	2
 frecani	gorí	2
-mahafúz	faná	2
+mahafúz	fána	2
 héfazoti	gaáth	2
 óla	elaka	2
 or	mónteka	2
@@ -17730,7 +17722,7 @@ zure	thél	2
 nok	ór	2
 ór	matá	2
 muktosor	nicán	2
-endila	gorí	2
+endhilla	gorí	2
 golar	thaai	2
 bañdí	raikké	2
 forol	forol	2
@@ -18270,7 +18262,7 @@ baicca	dani	2
 beçiáin	ókkol	2
 miala	ókkol	2
 ourot	ókkol	2
-estri	okkol	2
+estri	ókkol	2
 mohíla	ókkol	2
 banu	ókkol	2
 taajub	gor	2
@@ -18902,7 +18894,7 @@ ye	tuáñra	2
 doró	óigiyói	2
 neeler	ar	2
 becók	éçe	2
-endila	yó	2
+endhilla	yó	2
 yó	fattór	2
 óu	iman	2
 allahr	hotá	2
@@ -19224,7 +19216,7 @@ náfang	buk	1
 buk	añdá	1
 añdá	tói	1
 rastar	íkka	1
-wapes	nuaibóu	1
+waapes	nuaibóu	1
 óile	asman	1
 ottú	ekkán	1
 ekkán	zór	1
@@ -19447,8 +19439,8 @@ zinda	goríbou	1
 goríbou	tarfore	1
 tarfore	íbar	1
 hañsé	tuáñráttu	1
-tuáñráttu	wapes	1
-wapes	zagói	1
+tuáñráttu	waapes	1
+waapes	zagói	1
 tuáñrálla	duniyait	1
 duniyait	aséde	1
 beggín	foida	1
@@ -19701,8 +19693,8 @@ rob	loi	1
 loi	dola	1
 ar	yiánde	1
 tará	íbar	1
-hañsé	wapes	1
-wapes	zaibou	1
+hañsé	waapes	1
+waapes	zaibou	1
 niyamot	oré	1
 goró	ziyán	1
 ziyán	aññí	1
@@ -20061,8 +20053,8 @@ bútore	óon	1
 óon	óttu	1
 óttu	aññí	1
 aññí	allah	1
-hañsé	faná	1
-faná	saáir	1
+hañsé	fána	1
+fána	saáir	1
 becók	yián	1
 yián	uggwá	1
 gouru	noó	1
@@ -20162,7 +20154,7 @@ dhóilla	doró	1
 óigiyói	yáto	1
 yáto	ebbre	1
 becók	fattór	1
-endila	fattór	1
+endhilla	fattór	1
 zibáttu	hál	1
 ókkol	tes	1
 ói	neeler	1
@@ -20834,8 +20826,8 @@ baade	kitab	1
 bútottu	bicí	1
 yé	saádde	1
 saádde	tuáñráre	1
-tuáñráre	wapes	1
-wapes	kafér	1
+tuáñráre	waapes	1
+waapes	kafér	1
 kafér	banai	1
 fare	ne	1
 ne	tarár	1
