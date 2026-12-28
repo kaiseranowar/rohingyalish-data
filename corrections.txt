@@ -34,6 +34,7 @@ añái	Añí
 bad	beédh
 bade	baade
 bandi	bañdí
+bathroom	batrúm
 beechom	beeckom
 beggun	beggún
 beggúne	beggún
@@ -246,6 +247,7 @@ labor	lebár
 labour	lebár
 language	lénguic
 laptop	lepthóp
+latrine	leththín
 learn	laárn
 life	laáif
 line	lain
@@ -371,6 +373,7 @@ teacher	thicár
 think	tínk
 tika	thika
 time	thaim
+toilet	thuwailéth
 toin	thoin
 tomtom	Thom Thom
 toura	Tourat
