@@ -373,9 +373,11 @@ duan	58
 zará	58
 demak	57
 raká	56
+taallukat	56
 ttu	56
 óitou	56
 jiníc	55
+taalluk	55
 torfóttu	55
 aram	55
 mesál	55
@@ -476,7 +478,6 @@ féla	45
 baf	45
 wala	45
 zon	45
-taallukat	45
 zendhilla	45
 faibollá	45
 híya	45
@@ -520,7 +521,6 @@ hámil	41
 nise	40
 hélaf	40
 kissá	40
-taaluk	40
 toiyar	40
 lékin	40
 kiyór	40
@@ -1196,7 +1196,6 @@ Kamárar	15
 báires	15
 zonoré	15
 áñçi	15
-taalluk	15
 háin	15
 addé	15
 táai	15
@@ -1466,7 +1465,6 @@ kobza	11
 komputar	11
 kompyuthar	11
 milizúli	11
-taalukat	11
 hale	11
 miyáiya	11
 cupai	11

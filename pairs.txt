@@ -429,6 +429,7 @@ bicí	gom	13
 mili	yóre	13
 gorí	farede	13
 forók	gorá	13
+loi	taalluk	13
 fusár	gorí	13
 kaanun	or	13
 lage	ar	13
@@ -658,7 +659,6 @@ mozbut	fáisela	10
 gor	ór	10
 bicí	ham	10
 gorí	diyé	10
-loi	taaluk	10
 córom	zaga	10
 béra	sóol	10
 súal	zuab	10
@@ -1087,10 +1087,10 @@ izzot	gorá	8
 cámel	aséde	8
 aám	hísafe	8
 tíade	zaga	8
-lói	taaluk	8
-taaluk	aséde	8
+lói	taalluk	8
+taalluk	aséde	8
 ór	baabote	8
-taaluk	zardé	8
+taalluk	zardé	8
 kérmos	goróya	8
 cúru	gor	8
 cúru	gorér	8
@@ -1276,7 +1276,7 @@ mazé	máijja	6
 golot	sára	6
 baicca	danir	6
 dhoóñr	dhoóñr	6
-taaluk	goróon	6
+taalluk	goróon	6
 cek	goijjé	6
 fuain	sára	6
 goréde	jiníc	6
@@ -2944,7 +2944,7 @@ dhoóñr	añti	4
 larái	goróon	4
 zura	diyé	4
 cúru	gorá	4
-taaluk	gorá	4
+taalluk	gorá	4
 gorí	saiyé	4
 maalumat	dola	4
 káamel	goijjé	4
@@ -3198,8 +3198,8 @@ or	féccwa	4
 dháhor	féccwa	4
 ciñçír	fethi	4
 hórof	lekóon	4
-taaluk	goré	4
-taaluk	gorér	4
+taalluk	goré	4
+taalluk	gorér	4
 or	mahéri	4
 join	goijjá	4
 thala	ola	4
@@ -3325,7 +3325,7 @@ dubara	fura	4
 dubara	kámel	4
 nafosón	goijjé	4
 nokol	goré	4
-taaluk	goijjá	4
+taalluk	goijjá	4
 norom	gor	4
 elaj	gorá	4
 zorurot	gorér	4
@@ -4849,7 +4849,6 @@ fuain	seton	3
 seton	tákede	3
 tákede	thaim	3
 añára	cánti	3
-loi	taalluk	3
 gorí	daháile	3
 daháile	añárar	3
 añárar	fuaindóttu	3
@@ -8192,8 +8191,8 @@ tuñáttu	ferecani	3
 ferecani	lager	3
 aiyó	thaim	3
 thaim	ibáre	3
-ibáre	taalukat	3
-taalukat	mozbut	3
+ibáre	taallukat	3
+taallukat	mozbut	3
 mozbut	goríbolla	3
 édde	moksót	3
 moksót	ókkol	3
@@ -12515,7 +12514,7 @@ sáañt	der	2
 sáhara	der	2
 córik	goijjé	2
 córik	gorá	2
-taaluk	goijjéde	2
+taalluk	goijjéde	2
 ektiar	goijjé	2
 foróz	goijjé	2
 biccácdir	ekdindir	2
@@ -12990,7 +12989,7 @@ koudh	lofzó	2
 kaanuni	sónot	2
 bañdár	kaanun	2
 fisóttu	lora	2
-letki	taaluk	2
+letki	taalluk	2
 ekzo	loi	2
 ekzon	lekí	2
 lekí	lekí	2
@@ -13251,7 +13250,7 @@ oulfóul	fan	2
 demak	gúraizoon	2
 kúcir	zahér	2
 raabeta	gor	2
-taaluk	gor	2
+taalluk	gor	2
 juáin	raabeta	2
 ettefak	rai	2
 anjam	or	2
@@ -13382,8 +13381,8 @@ undur	uçé	2
 bór	mal	2
 mal	tuléde	2
 tuléde	micín	2
-demak	taaluk	2
-taaluk	rakéde	2
+demak	taalluk	2
+taalluk	rakéde	2
 gura	fáça	2
 gura	ful	2
 sóittor	sán	2
@@ -13892,7 +13891,7 @@ neelai	der	2
 baáir	goríder	2
 hárej	goríder	2
 aram	sára	2
-insáfi	taaluk	2
+insáfi	taalluk	2
 bodsólluk	gorá	2
 tomiz	gorá	2
 mocuwara	gor	2
@@ -15152,7 +15151,7 @@ cúkcak	goróon	2
 mazégóli	matoon	2
 intarbyu	goijjé	2
 intarbyu	douya	2
-koribi	taaluk	2
+koribi	taalluk	2
 dhor	laga	2
 dhor	lagaiyé	2
 dhor	lagagiyé	2
@@ -15230,12 +15229,12 @@ musúlman	ór	2
 ekála	goré	2
 alok	táke	2
 síra	raké	2
-taaluk	haçi	2
+taalluk	haçi	2
 haçi	raké	2
 ekála	raikké	2
 ekála	raká	2
 alok	raikké	2
-taaluk	haçí	2
+taalluk	haçí	2
 haçí	raikké	2
 istanbul	cóor	2
 komputar	teknoloji	2
@@ -15420,10 +15419,10 @@ lethar	hédh	2
 hórof	tulóon	2
 lekóon	ór	2
 ór	torika	2
-taaluk	goríde	2
+taalluk	goríde	2
 wáasta	bana	2
 mili	hamgoré	2
-taaluk	goráider	2
+taalluk	goráider	2
 wáasta	banaider	2
 mili	hamgorér	2
 wáasta	banoon	2
@@ -16776,9 +16775,9 @@ namonzur	gor	2
 maná	gorá	2
 nafosón	gorá	2
 boiyan	goré	2
-taaluk	asé	2
+taalluk	asé	2
 ricta	raké	2
-taaluk	goijjé	2
+taalluk	goijjé	2
 ricta	raikké	2
 uçók	boiçók	2
 zaa	aá	2
@@ -17758,7 +17757,7 @@ oré	rukíbélla	2
 nuksan	rukíbélla	2
 séth	goríbélla	2
 zar	loi	2
-taaluk	óitfare	2
+taalluk	óitfare	2
 tuáñr	íkka	2
 séikka	ruthu	2
 séikka	ruthi	2
@@ -18751,7 +18750,7 @@ zon	óre	2
 golot	rastat	2
 seróf	fáasek	2
 zará	allahr	2
-bála	taaluk	2
+bála	taalluk	2
 hókum	goijjé	2
 goijjé	íin	2
 ar	duniyait	2
@@ -19411,7 +19410,7 @@ waada	gorí	1
 ye	juçi	1
 juçi	tákibellá	1
 ekzon	bála	1
-taaluk	rakíbélla	1
+taalluk	rakíbélla	1
 rakíbélla	din	1
 din	loi	1
 loi	bazí	1
@@ -20281,7 +20280,7 @@ ebadot	no	1
 goijjó	seróf	1
 seróf	allah	1
 ré	baade	1
-taaluk	goró	1
+taalluk	goró	1
 goró	maa	1
 baf	ókkol	1
 ar	egena	1

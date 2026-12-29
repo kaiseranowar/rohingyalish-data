@@ -71,9 +71,10 @@ civil	sivíl
 ciz	cis
 communication	komiunikécen
 community	komíunithi
-complain	compléin
-complen	compléin
-complén	compléin
+complain	kompléin
+complen	kompléin
+complén	kompléin
+complín	kompléin
 computer	kompyúthar
 confidence	konfídhens
 confident	konfídhenth
@@ -143,6 +144,7 @@ faná	fána
 fañcót	fañccót
 fear	fíyar
 fekoóñrar	feth hoóñrar
+firstly	fásthli
 foittodin	fottidin
 foittódin	fottidin
 food	fúudh
@@ -274,6 +276,7 @@ mocuara	mocuwara
 molla	mollá
 money	máni
 morot fua	morotfua
+myanmar	Miyenmar
 nabiccác	na biccác
 need	niídh
 net	neéth
@@ -367,6 +370,9 @@ system	sísthem
 sémith	cémith
 sóngodda	sónghoddá
 sónodda	sónghoddá
+taaluk	taalluk
+taalukat	taallukat
+taalukot	taallukat
 taibo	táaibou
 teach	tíc
 teacher	thicár
